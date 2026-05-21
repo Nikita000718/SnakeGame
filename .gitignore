@@ -1,3 +1,4 @@
 .venv/
 .idea/
 record.txt
+.DS_Store
